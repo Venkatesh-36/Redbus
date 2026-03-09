@@ -1,0 +1,342 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+.topnav{
+    padding: 1vh;
+    font-size: 100%;
+    margin-top: 10px;
+    margin-right: 30px;
+    transition: transform 0.2s linear;
+}
+.topnav:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.list a{
+    color: gray;
+}
+.nav{
+    width: 100vw;
+    background-color: white;
+    border-bottom: 2px solid #F2F2F8;
+    position: fixed;
+    z-index: 1;
+}
+.raillogo{
+    text-decoration: none;
+    color: black;
+    margin-top: 10px;
+}
+.info button:hover{
+    background-color:#F2F2F8;
+}
+a{
+    text-decoration: none;;
+}
+hr{
+    margin-top: 20px;
+}
+.nav1 {
+    width: 65vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.buslogo{
+    border-bottom:4px solid #CB383F;
+    color: #CB383F;
+    display: flex;
+    flex-direction: column;
+    margin-left: 50px;
+    margin-right: 50px;
+    font-size: 12px;
+    text-align: center;
+    flex-wrap:wrap;
+    transition: transform 0.5s linear;
+}
+.buslogo:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.move{
+    
+    margin-top: 10px;
+}
+.move{
+    animation: move 0.5s linear;
+}
+@keyframes move{
+    0%{
+        transform: translateX(-150px);
+    }
+}
+.logo{
+    height: 6vh;
+    width: 70px;
+}
+.rail{
+    height: 4vh;
+    filter: brightness(0) saturate(100%);
+    opacity: 1;
+    margin-bottom: 10px;
+    transition: transform 0.5s linear;
+}
+.rail:hover,.raillogo:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.raillogo{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin-left: 1%;
+    font-size: 0.8rem;
+    text-align: center;
+    width: 70px;
+    transition: transform 0.5s linear;
+}
+.logos{
+    display: flex;
+}
+button{
+    border:none;
+    background-color: transparent;
+    font-size: 100%;
+    border-radius: 999px;
+}
+.rail{
+    font-size:1rem;
+    text-align: right;
+    opacity: 0.5;
+}
+.footer{
+    background-color: #F2F2F8;
+    padding: 25px;
+    border-top:2px solid #C3B6D7;
+    display: flex;
+    flex-wrap:wrap;
+}
+.fquestion{
+    width: 65vw;
+    padding-left:1%;
+    font-size: 18px;
+    margin: auto;
+}
+.list {
+    display: flex;
+    flex-wrap:wrap;
+    margin-top: 50px;
+    justify-content: space-between;
+    font-size: 18px;
+    margin-bottom: 50px;
+}
+.bottom{
+    opacity:0.6;
+    font-size: 15px;
+}
+.bottop{
+    display: flex;
+    align-items: center;
+    flex-wrap:wrap;
+}
+.bot{
+    margin-right: 30px;
+}
+.botbot{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap:wrap;
+    margin-top: 20px;
+}
+.botimg i{
+    font-size: 25px;
+    margin-left: 20px;
+}
+.botimg i:hover{
+    transform: scale(1.1);
+}
+.list button:hover{
+    background-color: #E6E6F7;
+    cursor: pointer;
+}
+.list button{
+    padding: 10px;
+    margin-top: 10px;
+    opacity: 0.6;
+}
+.list button:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.list p{
+    margin-top: 20px;
+}
+.list1{
+    margin-right: 20px;
+}
+.list2{
+    margin-right: 20px;
+}
+.list3{
+    margin-right: 20px;
+}
+.body{
+    background-color: #F2F2F8 ;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap:wrap;
+    align-items: center;
+    flex-direction: column;
+}
+.body h1{
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 30px;
+    margin-top: 100px;
+}
+.body1{
+    width: 100%;
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: center;
+}
+.now{
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 1px 2px 5px black;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-right: 30px;
+}
+.ticket{
+    width: 100%;
+    box-shadow: 1px 2px 5px black;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+    color: black;
+}
+.already{
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 1px 2px 5px black;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.layer2{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px dotted gray;
+    margin-bottom: 15px;
+}
+.lay{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+    line-height: 25px;
+    margin-right: 10px;
+}
+.rate button{
+    background-color: #008000;
+    padding: 5px;
+    color: white;
+    border-radius: 10px;
+}
+.rate{
+    text-align: center;
+    background-color: #E2EEE3;
+    border-radius: 10px;
+    margin-left: 15px;
+}
+.layer3 button{
+    background-color:#E4ECFD ;
+    padding: 8px;
+    margin-right: 10px;
+    color: rgba(0,0,0,0.8);
+}
+.subhead{
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 30px;
+}
+.rightalign{
+    text-align: right;
+}
+.info{
+    margin-left: 30px;
+    display: flex;
+}
+.up{
+    animation: up 0.3s linear;
+    opacity:1;
+}
+@keyframes up{
+    0%{
+        transform: translateY(100px);
+        opacity:0;
+    }
+}
+@media (max-width: 1600px){
+    .now{
+        width: 80%;
+        margin-bottom: 50px;
+        margin-right: 0px;
+    }
+    .already{
+        width: 80%;
+    }
+    .body1{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media (max-width:1060px){
+ .info{
+        margin-left: 0px;
+    }
+    .nav1{
+        justify-content: center;
+    }
+}
+@media (max-width:850px){
+    .botimg i{
+       margin-top: 15px;
+    }
+}
+@media (max-width:700px){
+    .lay{
+        margin-top: 15px;
+    }
+    .ticket{
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+}
+@media (max-width:460px){
+    .rate{
+        margin-top: 15px;
+    }
+}
+@media(max-width:400px){
+    .layer3 button{
+        margin-top: 10px;
+    }
+}

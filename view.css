@@ -1,0 +1,244 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+a{
+    text-decoration: none;
+}
+.topnav{
+    padding: 1vh;
+    font-size: 100%;
+    margin-top: 10px;
+    margin-right: 30px;
+    transition: transform 0.5s linear;
+}
+.nav{
+    width: 100vw;
+    background-color: white;
+    border-bottom: 2px solid #F2F2F8;
+    margin-bottom: 30px;
+    position: fixed;
+    z-index:1;
+}
+.info button:hover{
+    background-color:#F2F2F8;
+    transform: scale(1.1);
+}
+.info{
+    display: flex;
+    flex-wrap: nowrap;
+}
+.list a{
+    color: gray;
+}
+.nav1 {
+    width: 65vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.buslogo{
+    border-bottom:4px solid #CB383F;
+    color: #CB383F;
+    display: flex;
+    flex-direction: column;
+    margin-left: 50px;
+    margin-right: 50px;
+    font-size: 12px;
+    text-align: center;
+    transition: transform 0.5s linear;
+}
+.buslogo{
+    text-decoration: none;
+}
+.logo{
+    height: 6vh;
+    width: 70px;
+}
+.rail{
+    height: 4vh;
+    filter: brightness(0) saturate(100%);
+    opacity: 1;
+    margin-bottom: 10px;
+    transition: transform 0.5s linear;
+}
+.move{
+    
+    margin-top: 10px;
+}
+.move{
+    animation: move 0.5s linear;
+}
+@keyframes move{
+    0%{
+        transform: translateX(-150px);
+    }
+}
+.rail:hover,.raillogo:hover{
+    transform:scale(1.1);
+}
+.raillogo{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin-left: 1%;
+    font-size: 0.8rem;
+    text-align: center;
+    width: 70px;
+    transition: transform 0.5s linear;
+}
+.buslogo:hover{
+    transform:scale(1.1);
+}
+.raillogo{
+    text-decoration: none;
+    color: black;
+    margin-top: 10px;
+}
+.logos{
+    display: flex;
+}
+button{
+    border:none;
+    background-color: transparent;
+    font-size: 100%;
+    border-radius: 999px;
+}
+.rail{
+    font-size:1rem;
+    text-align: right;
+    opacity: 0.5;
+}
+.footer{
+    background-color: #F2F2F8;
+    padding: 25px;
+    border-top:2px solid #C3B6D7;
+}
+.fquestion{
+    width: 65vw;
+    padding-left:1%;
+    font-size: 18px;
+    margin: auto;
+}
+.list {
+    display: flex;
+    flex-wrap:wrap;
+    margin-top: 50px;
+    justify-content: space-between;
+    font-size: 18px;
+    margin-bottom: 50px;
+}
+.bottom{
+    opacity:0.6;
+    font-size: 15px;
+}
+.bottop{
+    display: flex;
+    align-items: center;
+    flex-wrap:wrap;
+}
+.bot{
+    margin-right: 30px;
+}
+.botbot{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap:wrap;
+}
+.botimg i{
+    font-size: 25px;
+    margin-left: 20px;
+    margin-top: 15px;
+}
+.list button:hover{
+    background-color: #E6E6F7;
+}
+.list button{
+    padding: 10px;
+    margin-top: 10px;
+    opacity:0.6;
+}
+.list p{
+    margin-top: 20px;
+}
+.list1{
+    margin-right: 20px;
+}
+.list2{
+    margin-right: 20px;
+}
+.list3{
+    margin-right: 20px;
+}
+.content1{
+    width: 370px;
+    box-shadow: 1px 2px 5px black;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    padding-bottom: 30px;
+    animation: up 0.5s linear;
+    margin-top: 4em;
+}
+.bottom hr{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.botimg i:hover{
+    transform: scale(1.1);
+}
+.main1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+}
+.top{
+    height: 100px;
+    background-color: #CB383F;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    color: white;
+    font-size: 30px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.book{
+    padding-right: 30px;
+    padding-left: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.vehicle{
+    text-align: center;
+    padding: 10px;
+    border-top: 2px dotted gray;
+}
+.book i{
+    font-size: 30px;
+}
+.book div:nth-child(2){
+    text-align: right;
+}
+.fa-bus-simple{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+@keyframes up{
+    0%{
+        transform: translateY(100px);
+        opacity: 0;
+    }
+}
+@media (max-width:1060px){
+    .nav1{
+        justify-content: center;
+    }
+}
